@@ -1,7 +1,0 @@
-C:/Users/IT7/Documents/Examen2023/build/Desktop_x86_windows_msys_pe_64bit_Debug/CMakeFiles/Examen2023.dir
-C:/Users/IT7/Documents/Examen2023/build/Desktop_x86_windows_msys_pe_64bit_Debug/CMakeFiles/edit_cache.dir
-C:/Users/IT7/Documents/Examen2023/build/Desktop_x86_windows_msys_pe_64bit_Debug/CMakeFiles/rebuild_cache.dir
-C:/Users/IT7/Documents/Examen2023/build/Desktop_x86_windows_msys_pe_64bit_Debug/CMakeFiles/list_install_components.dir
-C:/Users/IT7/Documents/Examen2023/build/Desktop_x86_windows_msys_pe_64bit_Debug/CMakeFiles/install.dir
-C:/Users/IT7/Documents/Examen2023/build/Desktop_x86_windows_msys_pe_64bit_Debug/CMakeFiles/install/local.dir
-C:/Users/IT7/Documents/Examen2023/build/Desktop_x86_windows_msys_pe_64bit_Debug/CMakeFiles/install/strip.dir
